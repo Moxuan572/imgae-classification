@@ -1,0 +1,21 @@
+# 忽略缓存
+__pycache__/
+*.pyc
+
+# 忽略模型权重
+*.pth
+*.pt
+*.ckpt
+
+# 忽略日志
+logs/
+logs_*/
+
+# 忽略缓存文件夹
+modelscope_cache/
+.idea/
+
+# 忽略数据集压缩包
+*.zip
+*.tar
+*.rar
